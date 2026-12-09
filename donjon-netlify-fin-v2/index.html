@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Donjon &amp; Dragon — La Légende de la Flamme d’Aube</title>
+<meta name="description" content="Donjon &amp; Dragon : six héros, quinze donjons, cinq boss et un dragon. Un jeu d’aventure gratuit, directement dans ton navigateur. Rallume la Flamme d’Aube !">
+<meta name="theme-color" content="#0c0806">
+<meta name="color-scheme" content="dark">
+<meta name="application-name" content="Donjon &amp; Dragon">
+<meta name="apple-mobile-web-app-title" content="Donjon">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:title" content="Donjon &amp; Dragon — La Légende de la Flamme d’Aube">
+<meta property="og:description" content="Six héros, quinze donjons, cinq boss et un dragon. Joue gratuitement dans ton navigateur.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Donjon &amp; Dragon">
+<meta property="og:image" content="/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Donjon &amp; Dragon : une flamme au sommet d’une montagne, un dragon dans la nuit.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Donjon &amp; Dragon — La Légende de la Flamme d’Aube">
+<meta name="twitter:description" content="Six héros, quinze donjons, cinq boss et un dragon. Joue gratuitement dans ton navigateur.">
+<meta name="twitter:image" content="/og.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><style>#intro{display:none}body.introlock{overflow:auto}</style></noscript>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Donjon & Dragon","alternateName":"La Légende de la Flamme d’Aube","description":"Six héros, quinze donjons, cinq boss et un dragon. Un jeu d’aventure gratuit à jouer dans le navigateur.","inLanguage":["fr","en"],"genre":["Action","Aventure","Roguelite"],"applicationCategory":"Game","operatingSystem":"Any (navigateur web)","playMode":["SinglePlayer","MultiPlayer"],"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"}}</script>
+</head>
+<body class="introlock">
+<a class="skip-link" href="#jeu">Aller au jeu</a>
+
+<div id="intro" role="dialog" aria-modal="true" aria-label="Entrée dans Aldoria">
+  <div id="fl" aria-hidden="true"><svg viewBox="0 0 100 130"><defs><linearGradient id="g1" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8492b"/><stop offset=".55" stop-color="#ff8c2e"/><stop offset="1" stop-color="#ffd24a"/></linearGradient><linearGradient id="g2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff8c2e"/><stop offset="1" stop-color="#fff2a8"/></linearGradient></defs><path class="f1" fill="url(#g1)" d="M50 4C54 28 86 44 86 82c0 26-16 44-36 44S14 108 14 82c0-18 10-26 16-40 4 12 8 16 12 18C40 40 44 22 50 4z"/><path class="f2" fill="url(#g2)" d="M50 40c3 16 26 28 26 52 0 18-11 30-26 30S24 110 24 92c0-12 6-18 10-28 3 8 6 10 9 11-1-14 2-24 7-35z"/><path class="f3" fill="#fffbe6" d="M50 78c2 9 14 15 14 28 0 10-6 16-14 16s-14-6-14-16c0-7 3-10 6-16 2 4 3 5 5 6 0-8 1-13 3-18z"/></svg><i class="smoke"></i><i class="smoke"></i><i class="smoke"></i><i class="ember"></i><i class="ember"></i><i class="ember"></i><i class="ember"></i><i class="ember"></i><i class="ember"></i><i class="ember"></i></div>
+  <h2 id="ih">La Flamme d’Aube vacille…</h2>
+  <p id="ip" aria-live="polite">Pendant mille ans, elle a veillé sur Aldoria.</p>
+  <button class="btn" id="ib" type="button">🔥 Rallumer la Flamme</button>
+  <button class="skip" id="is" type="button">Passer</button>
+</div>
+
+<nav class="nav" id="nav" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="brand" href="#top-page" aria-label="Donjon &amp; Dragon, haut de page">
+      <svg viewBox="0 0 100 130" aria-hidden="true"><path fill="#ff8c2e" d="M50 4C54 28 86 44 86 82c0 26-16 44-36 44S14 108 14 82c0-18 10-26 16-40 4 12 8 16 12 18C40 40 44 22 50 4z"/><path fill="#ffd24a" d="M50 40c3 16 26 28 26 52 0 18-11 30-26 30S24 110 24 92c0-12 6-18 10-28 3 8 6 10 9 11-1-14 2-24 7-35z"/></svg>
+      Donjon &amp; Dragon
+    </a>
+    <button id="navb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu">☰</button>
+    <div class="menu" id="menu">
+      <a href="#mur">Mur des héros</a>
+      <a href="#histoire">Histoire</a>
+      <a href="#heros">Héros</a>
+      <a href="#journal">Journal</a>
+      <a href="#bestiaire">Bestiaire</a>
+      <a class="go" href="#jeu">Jouer</a>
+    </div>
+  </div>
+  <i id="sp" aria-hidden="true"></i>
+</nav>
+
+<main id="top-page">
+<header class="hero">
+  <div class="stars" aria-hidden="true"></div>
+  <svg class="scene" viewBox="0 0 1600 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+    <defs>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffcf6a" stop-opacity=".95"/><stop offset=".35" stop-color="#ff8c2e" stop-opacity=".5"/><stop offset="1" stop-color="#ff5a14" stop-opacity="0"/></radialGradient>
+      <linearGradient id="sf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8492b"/><stop offset=".55" stop-color="#ff8c2e"/><stop offset="1" stop-color="#ffe27a"/></linearGradient>
+      <linearGradient id="far" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1a2a"/><stop offset="1" stop-color="#220f1c"/></linearGradient>
+      <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26111f"/><stop offset="1" stop-color="#14080f"/></linearGradient>
+    </defs>
+    <circle class="summit-glow" cx="800" cy="232" r="190" fill="url(#glow)"/>
+    <path fill="url(#far)" d="M0 330 L90 290 L170 322 L270 250 L360 300 L450 262 L540 318 L640 270 L720 300 L880 296 L970 262 L1060 316 L1160 258 L1250 304 L1350 268 L1440 312 L1520 280 L1600 318 L1600 520 L0 520Z"/>
+    <path fill="url(#mid)" d="M330 520 L470 372 L545 392 L650 318 L728 292 L778 240 L800 226 L822 240 L872 292 L950 320 L1055 394 L1130 374 L1270 520Z"/>
+    <path fill="#0a0509" opacity=".55" d="M800 226 L778 240 L760 300 L790 270 L800 330 L812 272 L842 302 L822 240Z"/>
+    <g class="summit-flame" aria-hidden="true"><path fill="url(#sf)" d="M800 184 C806 204 822 212 822 230 C822 243 812 252 800 252 C788 252 778 243 778 230 C778 217 787 211 792 199 C795 206 797 208 800 211 C800 202 799 194 800 184Z"/><path fill="#fff6c8" d="M800 216 C803 224 811 228 811 237 C811 244 806 248 800 248 C794 248 789 244 789 237 C789 232 792 230 794 224 C797 228 798 228 800 230 C799 224 800 220 800 216Z"/></g>
+    <g class="dragon"><g transform="translate(0 96) scale(.85)" fill="#07030a"><path class="wing" d="M118 62 L150 8 L146 32 L170 14 L164 42 L140 64Z" opacity=".75"/><path d="M20 70 C50 58 90 56 120 60 L150 52 L176 44 L196 46 L206 52 L194 56 L204 62 L184 64 L156 66 L124 76 C92 84 52 82 20 70Z"/><path d="M176 44 L168 30 L184 42Z"/><path d="M24 70 C14 76 8 84 0 94 C14 88 26 84 42 79Z"/><path class="wing" d="M92 62 L52 12 L78 28 L84 2 L106 26 L124 8 L128 64Z"/></g></g>
+    <path fill="#0a0509" d="M0 520 L0 440 L70 412 L140 448 L230 396 L330 452 L420 430 L520 478 L640 456 L760 492 L870 462 L980 490 L1090 452 L1190 480 L1290 430 L1380 462 L1470 404 L1540 440 L1600 418 L1600 520Z"/>
+    <path fill="#060307" d="M0 520 L0 488 L110 470 L250 500 L390 480 L540 508 L700 492 L860 512 L1020 494 L1180 510 L1340 486 L1480 504 L1600 484 L1600 520Z"/>
+    <g fill="#060307"><path d="M232 396 L232 346 L224 346 L224 338 L236 338 L236 330 L248 330 L248 338 L260 338 L260 346 L252 346 L252 410Z"/><path d="M1352 436 L1352 396 L1346 396 L1346 388 L1356 388 L1356 382 L1368 382 L1368 388 L1378 388 L1378 396 L1372 396 L1372 440Z"/></g>
+  </svg>
+  <canvas id="embers" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <span class="eyebrow">La Légende de la Flamme d’Aube</span>
+    <h1>Donjon<span class="amp">&amp;</span>Dragon</h1>
+    <p class="lede">La Flamme d’Aube s’éteint. Six héros, quinze donjons, des boss et un dragon. Ton histoire commence au premier niveau.</p>
+    <div class="cta">
+      <a class="btn" href="#jeu">⚔️ Jouer maintenant</a>
+      <a class="btn alt" href="#histoire">Lire l’histoire</a>
+    </div>
+    <ul class="stats" aria-label="Le jeu en chiffres">
+      <li><b>6</b><span>Héros</span></li>
+      <li><b>15</b><span>Donjons</span></li>
+      <li><b>5</b><span>Boss</span></li>
+      <li><b>∞</b><span>Mode infini</span></li>
+    </ul>
+  </div>
+</header>
+
+<section id="jeu" aria-labelledby="jeu-t">
+  <div class="wrap">
+    <h2 class="sr" id="jeu-t">Le jeu</h2>
+    <div class="stage rv" id="stage">
+      <div class="frame" id="frame">
+        <div class="loading" aria-hidden="true"><svg viewBox="0 0 100 130"><path fill="#ff8c2e" d="M50 4C54 28 86 44 86 82c0 26-16 44-36 44S14 108 14 82c0-18 10-26 16-40 4 12 8 16 12 18C40 40 44 22 50 4z"/><path fill="#ffd24a" d="M50 40c3 16 26 28 26 52 0 18-11 30-26 30S24 110 24 92c0-12 6-18 10-28 3 8 6 10 9 11-1-14 2-24 7-35z"/></svg>Le donjon s’ouvre…</div>
+        <iframe title="Donjon &amp; Dragon, le jeu" src="/game.html" loading="lazy" allow="fullscreen; web-share; gamepad"></iframe>
+      </div>
+    </div>
+    <noscript><p class="wallmsg">Le jeu a besoin de JavaScript. Active-le dans ton navigateur pour entrer dans Aldoria.</p></noscript>
+    <div class="bar rv">
+      <div class="prog"><span id="prog">Progression : niveau 1 sur 15</span><div class="track" role="presentation"><i id="progbar"></i></div></div>
+      <div class="dock">
+        <button class="btn alt sm" type="button" id="qd">🔥 Défi du jour</button>
+        <button class="btn alt sm" type="button" id="qc">🎁 Coffre du jour</button>
+        <button class="btn alt sm" type="button" id="qlb">🏆 Classement</button>
+        <button class="btn alt sm" type="button" id="fs">⛶ Plein écran</button>
+      </div>
+    </div>
+    <ul class="keys rv" aria-label="Commandes">
+      <li><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> bouger</li>
+      <li><kbd>Espace</kbd> roulade ou attaque spéciale</li>
+      <li><kbd>P</kbd> pause</li>
+      <li><kbd>M</kbd> musique</li>
+      <li>Ton héros frappe tout seul. Sur téléphone, mets-le en paysage.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="mur" aria-labelledby="mur-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Classement en ligne</span><h2 id="mur-t">Mur des héros</h2><div class="orn" aria-hidden="true"><i></i></div><p>Les meilleurs aventuriers du moment. Inscris ton pseudo dans le classement du jeu pour y entrer.</p></div>
+    <p class="wallmsg" id="wallmsg" role="status"></p>
+    <div class="wall" id="wall"></div>
+    <p class="more"><button class="btn alt" type="button" id="wlb">🏆 Voir le classement complet</button></p>
+  </div>
+</section>
+
+<section id="histoire" class="prolog" aria-labelledby="hist-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Le royaume d’Aldoria, il y a longtemps</span><h2 id="hist-t">Prologue</h2><div class="orn" aria-hidden="true"><i></i></div></div>
+    <div class="txt rv">
+      <p>Pendant mille ans, la Flamme d’Aube a veillé sur le royaume d’Aldoria. Tant qu’elle brûlait au sommet de la montagne Cendrecroc, les nuits restaient courtes et les monstres restaient sous terre.</p>
+      <p>Puis, une nuit sans lune, la Flamme a vacillé. Dans les profondeurs, les cachots se sont rouverts, les tombes se sont vidées, et quelque chose d’énorme s’est réveillé : le dragon ancestral, Vorgath.</p>
+      <p>Aldric, dernier garde de la Flamme, n’a ni armée ni plan. Il a une épée, un serment, et dix donjons à traverser. Sur sa route, il ne sera pas seul bien longtemps.</p>
+    </div>
+  </div>
+</section>
+
+<section id="heros" aria-labelledby="heros-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Ta compagnie</span><h2 id="heros-t">Les six héros</h2><div class="orn" aria-hidden="true"><i></i></div><p>Tu commences avec Aldric. Chaque donjon vaincu libère un nouveau compagnon.</p></div>
+    <div class="grid hgrid rv" id="hgrid"></div>
+  </div>
+</section>
+
+<section id="compagnons" aria-labelledby="comp-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Fidèles jusqu’au bout</span><h2 id="comp-t">Les compagnons</h2><div class="orn" aria-hidden="true"><i></i></div><p>Trois bêtes et esprits d’Aldoria se battent aux côtés des héros. Ils s’achètent dans la Boutique, sous « Talents &amp; compagnons ».</p></div>
+    <div class="grid rv">
+      <article class="card"><div class="med" aria-hidden="true">🦅</div><h3>Faucon du guet</h3><small>Tir à distance</small><p>Dressé par les sentinelles de Cendrecroc pour surveiller les ombres. Il pique sur l’ennemi le plus proche, de loin.</p></article>
+      <article class="card"><div class="med" aria-hidden="true">🐺</div><h3>Loup de garde</h3><small>Morsure</small><p>Ancien compagnon des chasseurs du marais. Fidèle, il fonce mordre tout ce qui s’approche de son maître.</p></article>
+      <article class="card"><div class="med" aria-hidden="true">✨</div><h3>Étincelle d’Aube</h3><small>Traits de feu</small><p>Une braise échappée de la Flamme. Elle suit les héros et crache de petits traits de feu sur les monstres.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="journal" aria-labelledby="jour-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Quinze chapitres</span><h2 id="jour-t">Le journal d’aventure</h2><div class="orn" aria-hidden="true"><i></i></div><p>Chaque chapitre s’écrit quand tu bats le dragon du niveau précédent. Joue pour lire la suite.</p></div>
+    <ol class="tl rv" id="chaps"></ol>
+  </div>
+</section>
+
+<section id="bestiaire" aria-labelledby="best-t">
+  <div class="wrap">
+    <div class="head rv"><span class="kicker">Ce qui rôde dans les donjons</span><h2 id="best-t">Bestiaire</h2><div class="orn" aria-hidden="true"><i></i></div></div>
+    <div class="chips rv" role="group" aria-label="Filtrer le bestiaire">
+      <button type="button" data-f="all" aria-pressed="true">Tous</button>
+      <button type="button" data-f="mob" aria-pressed="false">Monstres</button>
+      <button type="button" data-f="boss" aria-pressed="false">Boss</button>
+    </div>
+    <div class="grid bgrid rv" id="bgrid"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="#top-page">Donjon &amp; Dragon</a><p style="margin-top:12px">Un jeu, une histoire. Ta progression est sauvegardée dans ce navigateur : pas de compte, pas de pub, juste la Flamme.</p></div>
+      <div><h3>Explorer</h3><ul><li><a href="#jeu">Jouer</a></li><li><a href="#mur">Mur des héros</a></li><li><a href="#heros">Héros</a></li><li><a href="#bestiaire">Bestiaire</a></li></ul></div>
+      <div><h3>Commandes</h3><ul><li><p>Flèches : bouger</p></li><li><p>Espace : roulade / spécial</p></li><li><p>P : pause • M : musique</p></li><li><p>Joueur 2 : Z Q S D + Maj</p></li></ul></div>
+    </div>
+    <p class="copy">© Donjon &amp; Dragon — Aldoria t’attend.</p>
+  </div>
+</footer>
+
+<button class="btn alt" id="top" type="button" aria-label="Retour en haut">↑</button>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>
